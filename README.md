@@ -1,5 +1,7 @@
 # paseo-litellm-usage
 
+> **Archived.** This plugin has moved into [paseo-opencode-usage](https://github.com/Grzesie2k/paseo-opencode-usage), which combines the Bitropy, GitHub Copilot and LiteLLM usage sources in one plugin. Please use that repository instead.
+
 A [Paseo](https://paseo.sh) usage source that shows your [LiteLLM](https://docs.litellm.ai) proxy budget in the Usage panel.
 
 For every [OpenCode](https://opencode.ai) provider that has a login in `auth.json` and points at a LiteLLM proxy, it calls `GET /user/info` and shows:
